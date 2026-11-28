@@ -9,6 +9,10 @@ Build ONE self-contained HTML file explaining every question, for junior-high st
 
 See `../../notes/no-js-html-animation.md` for the CSS/SVG techniques and code patterns.
 
+## 0. Principle: make the imagined scene visible
+
+Physics questions mostly test whether a student can **picture the scene**: particles oscillating while the waveform travels, light bending at a surface, an image flipping as the object crosses f or 2f, a wave mirrored by which end it starts from. Textbooks show still images, and students fail at the step of animating them mentally. So for every question, ask "what must the student imagine here?" and draw or animate exactly that. Prefer motion over static figures whenever something changes over time or with a parameter.
+
 ## 1. Verify answers first
 
 - Read the key, then **solve every question yourself** and confirm they match.
